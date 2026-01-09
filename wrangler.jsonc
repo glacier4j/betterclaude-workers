@@ -9,12 +9,8 @@
 	"compatibility_date": "2025-12-13",
 	"routes": [
 		{
-			"pattern": "<YOUR_DOMAIN>/*",
-			"zone_name": "<YOUR_ZONE>"
-		},
-		{
-			"pattern": "*.<YOUR_DOMAIN>/*",
-			"zone_name": "<YOUR_ZONE>"
+			"pattern": "157981.xyz/claude/*",
+			"zone_name": "157981.xyz"
 		}
 	],
 	"placement": {
